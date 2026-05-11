@@ -1,0 +1,238 @@
+html{
+    box-sizing: border-box;
+}
+
+*, *:before, *:after {
+    box-sizing:inherit;
+}
+.container{
+display: grid;
+/* grid-template-columns: 1fr; */
+ }
+.web-icon{
+display: grid;
+float: left;
+width: 5em;
+height:5em;
+position: relative;
+left: 1em;
+
+}
+
+.nav-bar{
+background-color: #FAF0E7;
+padding: 1em 0;
+margin-bottom: 20px;
+
+}
+
+.navigation{
+    text-align: center;
+}
+
+a {
+    text-decoration: none;
+    color: #3E3020;
+}
+
+
+
+li {
+    display: inline-block;
+    text-align: center;
+    padding: 30px 60px;
+}
+
+
+
+
+.page-title{
+   background-color: #8E3A3C;
+}
+
+.page-title2{
+    background-color: #3E3020;
+}
+
+.page-title3{
+background-color: #FAF0E7;
+}
+
+.page-title4{
+    background-color: #72814D;
+}
+
+.container1{
+    background-color: #3E3020;
+}
+
+.container2{
+    background-color: #72814D;
+}
+
+.container3{
+    background-color: #8E3A3C;
+}
+
+.container4{
+    background-color: #F1A844;
+}
+
+/* Text Styles */
+
+.title-text1{
+font-family: "proxima-sera", sans-serif;
+font-weight: 700;
+font-style: italic;
+color:#FAF0E7;
+font-size: 2em;
+padding: 0 0 0 .75em;
+text-align: left;
+}
+
+.title-text2{
+font-family: "proxima-sera", sans-serif;
+font-weight: 700;
+font-style: italic;
+color:#F1A844;
+font-size: 3em;
+padding: 0 0 0 .75em;
+text-align: left;
+}
+
+.title-text3{
+font-family: "proxima-sera", sans-serif;
+font-weight: 700;
+font-style: italic;
+color:#3E3020;
+font-size: 3em;
+padding: 0 0 0 .75em;
+text-align: left;
+}
+
+.title-text4{
+font-family: "proxima-sera", sans-serif;
+font-weight: 700;
+font-style: italic;
+color:#FAF0E7;
+font-size: 3em;
+padding: 0 0 0 .75em;
+text-align: left;
+}
+
+.community-box{
+margin-top: 2em;
+background-color: #72814D;
+}
+
+.equity-box{
+margin-top: 2em;
+background-color: #72814D;   
+}
+
+.development-box{
+margin-top: 2em;
+margin-bottom: 2em;
+background-color: #72814D;     
+}
+
+.benefits-text{
+font-family: "proxima-nova-black", sans-serif;
+font-weight: 300;
+font-style: normal;
+color: #FAF0E7;
+}
+
+.homepage-bold{
+font-family: "proxima-sera", sans-serif;
+font-weight: 700;
+font-style: normal;   
+color: #FAF0E7;
+font-size: 1.5em;
+}
+
+.home-text{
+font-family: "proxima-nova-black", sans-serif;
+font-weight: 300;
+font-style: normal;
+color: #FAF0E7;
+padding-bottom: 1em;
+}
+
+.why-text{
+font-family: "proxima-nova-black", sans-serif;
+font-weight: 300;
+font-style: normal;
+color: #FAF0E7;
+padding-top: 1em;
+padding-bottom: 1em;
+}
+
+.body-text{
+  font-family: "proxima-nova-black", sans-serif;
+font-weight: 300;
+font-style: normal;
+color: #3E3020;
+padding-top: 1em;
+padding-bottom: 1em;  
+}
+
+.benefit-bold{
+font-family: "proxima-sera", sans-serif;
+font-weight: 700;
+font-style: normal;   
+color: #FAF0E7;
+font-size: 1.5em;
+padding-bottom: .25em;
+}
+
+.source-bold{
+font-family: "proxima-sera", sans-serif;
+font-weight: 700;
+font-style: normal;   
+color: #3E3020;
+font-size: 1.5em;
+padding-bottom: .25em;   
+}
+
+.thanks-bold{
+font-family: "proxima-sera", sans-serif;
+font-weight: 700;
+font-style: normal;   
+color: #3E3020;
+font-size: 1.5em;
+padding-bottom: .25em;      
+}
+
+
+
+
+
+/* PROXIMA SERA BOLD
+font-family: "proxima-sera", sans-serif;
+font-weight: 700;
+font-style: normal; */
+
+/* PROXIMA SERA BOLD ITALIC 
+font-family: "proxima-sera", sans-serif;
+font-weight: 700;
+font-style: italic; */
+
+/* PROXIMA NOVA REGULAR
+font-family: "proxima-nova-black", sans-serif;
+font-weight: 400;
+font-style: normal; */
+
+
+/* .info-button {
+
+    background: none;
+    border: none;
+    text-decoration: none;
+    font-family: inherit;
+    padding: 1em 2em;
+}
+
+.info-button:hover{
+   color: green;
+} */
